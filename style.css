@@ -1,0 +1,59 @@
+main {
+ background-image: url("cielo.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 560px;
+  text-align: center;
+
+}
+
+header {
+text-align: center;
+background-color: hwb(203 23% 7%);
+color: aliceblue;
+padding: 20px;
+font-size: 20px;
+}
+
+.parrafo {
+font-size: 13px;
+padding: 10px;
+color: #ffffff;
+}
+
+.parrafo2 {
+font-size: 30px;
+color: white;
+font-family: 'Times New Roman', Times, serif;
+}
+
+#ingresar {
+
+padding: 6px;
+border-radius: 10px;
+border: 1px solid white;
+
+
+}
+
+#botonha {
+
+padding: 6px;
+border-radius:10px ;
+}
+
+#botonha:hover {
+background: #11689e;
+color: aliceblue;
+}
+
+.agrupame {
+margin: 10px 263px 0px 0px ;
+}
+
+#mensaje {
+padding: 20px;
+margin: 8px 60px 0px 0px;
+}
